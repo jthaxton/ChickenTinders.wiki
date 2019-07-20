@@ -1,4 +1,3 @@
-# Folder Structure (Draft)
 ```
 ChickenTinders
 -- backend
