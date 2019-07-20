@@ -4,14 +4,13 @@ ChickenTinders
 |   -- api
 |       -- resource1.js
 |       -- resource2.js
-|   -- config
 |   -- models
 |       -- model1.js
 |       -- model2.js
 |   -- package.json
 |   -- third_party
 |      -- yelp.js
-
+|  -- config
 -- frontend
 |   -- package.json
 |   -- axios_helpers.js
