@@ -10,7 +10,7 @@ ChickenTinders
 |   -- package.json
 |   -- third_party
 |      -- yelp.js
-|  -- config
+|   -- config
 -- frontend
 |   -- package.json
 |   -- axios_helpers.js
