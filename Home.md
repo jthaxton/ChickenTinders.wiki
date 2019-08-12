@@ -1,10 +1,9 @@
 Welcome to the ChickenTinders wiki!
 
 # The Stack:
-Mongo
-Express
+Rails
 React
-Node
+Redux-Saga
 
 # Tech to consider:
 GraphQL
